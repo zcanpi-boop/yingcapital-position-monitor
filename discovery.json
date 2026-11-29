@@ -3,28 +3,28 @@
     "https://www.bankofengland.co.uk/rss/news": {
       "added": 1795680615.5296438,
       "active": false,
-      "trial": 1795939617.3421497,
+      "trial": 1795939739.6449802,
       "matches": 0,
       "wins": 0
     },
     "https://www.ft.com/artificial-intelligence?format=rss": {
       "added": 1795680615.5296438,
       "active": false,
-      "trial": 1795939617.3421497,
+      "trial": 1795939739.6449802,
       "matches": 0,
       "wins": 0
     },
     "https://www.theguardian.com/world/donaldtrump/rss": {
       "added": 1795680615.5296438,
       "active": false,
-      "trial": 1795939617.3421497,
+      "trial": 1795939739.6449802,
       "matches": 0,
       "wins": 0
     },
     "https://www.investing.com/rss/news_301.rss": {
       "added": 1795680615.5296438,
       "active": false,
-      "trial": 1795939617.3421497,
+      "trial": 1795939739.6449802,
       "matches": 0,
       "wins": 0
     }
@@ -32,7 +32,7 @@
   "publishers": {
     "cnbc.com": {
       "name": "CNBC",
-      "checked": 1795853429.6908157,
+      "checked": 1795939830.1885736,
       "last_seen": 1795853429.6908157
     },
     "washingtonpost.com": {
@@ -57,7 +57,7 @@
     },
     "reuters.com": {
       "name": "Reuters",
-      "checked": 1795853429.6908157,
+      "checked": 1795939830.1885736,
       "last_seen": 1795853429.6908157
     },
     "axios.com": {
@@ -72,7 +72,7 @@
     },
     "ft.com": {
       "name": "Financial Times",
-      "checked": 1795853429.6908157,
+      "checked": 1795939830.1885736,
       "last_seen": 1795853429.6908157
     },
     "bloomberg.com": {
@@ -122,7 +122,7 @@
     },
     "theguardian.com": {
       "name": "The Guardian",
-      "checked": 1795767028.4682114,
+      "checked": 1795939830.1885736,
       "last_seen": 1795853429.6908157
     },
     "forbes.com": {
@@ -202,12 +202,12 @@
     },
     "coindesk.com": {
       "name": "CoinDesk",
-      "checked": 1795853429.6908157,
+      "checked": 1795939830.1885736,
       "last_seen": 1795853429.6908157
     },
     "theblock.co": {
       "name": "The Block",
-      "checked": 1795767028.4682114,
+      "checked": 1795939830.1885736,
       "last_seen": 1795853429.6908157
     },
     "shattered.io": {
@@ -222,7 +222,7 @@
     },
     "investing.com": {
       "name": "Investing.com",
-      "checked": 1795767028.4682114,
+      "checked": 1795939830.1885736,
       "last_seen": 1795853429.6908157
     },
     "finance.biggo.com": {
@@ -877,7 +877,7 @@
     },
     "developer.nvidia.com": {
       "name": "NVIDIA Developer",
-      "checked": 1795767028.4682114,
+      "checked": 1795939830.1885736,
       "last_seen": 1795680615.5296438
     },
     "futurism.com": {
@@ -1026,5 +1026,5 @@
       "last_seen": 1795680615.5296438
     }
   },
-  "last_scan": 1795853429.6908157
+  "last_scan": 1795939830.1885736
 }
