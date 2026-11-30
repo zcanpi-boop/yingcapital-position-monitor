@@ -3,14 +3,14 @@
     "https://www.bankofengland.co.uk/rss/news": {
       "added": 1795680615.5296438,
       "active": false,
-      "trial": 1796026256.617,
+      "trial": 1796026376.9161496,
       "matches": 0,
       "wins": 0
     },
     "https://www.ft.com/artificial-intelligence?format=rss": {
       "added": 1795680615.5296438,
       "active": false,
-      "trial": 1796026256.617,
+      "trial": 1796026376.9161496,
       "matches": 0,
       "wins": 0
     },
@@ -31,12 +31,16 @@
     "https://blogs.nvidia.com/feed/": {
       "added": 1796026347.4792323,
       "active": false,
-      "trial": 0
+      "trial": 1796026376.9161496,
+      "matches": 0,
+      "wins": 0
     },
     "https://blogs.nvidia.com/comments/feed/": {
       "added": 1796026347.4792323,
       "active": false,
-      "trial": 0
+      "trial": 1796026376.9161496,
+      "matches": 0,
+      "wins": 0
     }
   },
   "publishers": {
