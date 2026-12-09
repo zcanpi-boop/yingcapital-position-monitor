@@ -3,7 +3,7 @@
     "https://www.bankofengland.co.uk/rss/news": {
       "added": 1795680615.5296438,
       "active": false,
-      "trial": 1796839622.8469772,
+      "trial": 1796839754.6641078,
       "matches": 0,
       "wins": 0
     },
@@ -31,21 +31,21 @@
     "https://blogs.nvidia.com/feed/": {
       "added": 1796026347.4792323,
       "active": false,
-      "trial": 1796839507.255884,
+      "trial": 1796839754.6641078,
       "matches": 0,
       "wins": 0
     },
     "https://blogs.nvidia.com/comments/feed/": {
       "added": 1796026347.4792323,
       "active": false,
-      "trial": 1796839507.255884,
+      "trial": 1796839754.6641078,
       "matches": 0,
       "wins": 0
     },
     "https://nvidianews.nvidia.com/rss.xml": {
       "added": 1796112750.161175,
       "active": false,
-      "trial": 1796839507.255884,
+      "trial": 1796839754.6641078,
       "matches": 0,
       "wins": 0
     }
