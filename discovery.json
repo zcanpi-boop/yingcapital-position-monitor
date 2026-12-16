@@ -3,28 +3,28 @@
     "https://www.bankofengland.co.uk/rss/news": {
       "added": 1795680615.5296438,
       "active": false,
-      "trial": 1797409254.4827206,
+      "trial": 1797409496.269662,
       "matches": 0,
       "wins": 0
     },
     "https://www.ft.com/artificial-intelligence?format=rss": {
       "added": 1795680615.5296438,
       "active": false,
-      "trial": 1797409254.4827206,
+      "trial": 1797409496.269662,
       "matches": 0,
       "wins": 0
     },
     "https://www.theguardian.com/world/donaldtrump/rss": {
       "added": 1795680615.5296438,
       "active": false,
-      "trial": 1797409254.4827206,
+      "trial": 1797409496.269662,
       "matches": 0,
       "wins": 0
     },
     "https://www.investing.com/rss/news_301.rss": {
       "added": 1795680615.5296438,
       "active": false,
-      "trial": 1797409254.4827206,
+      "trial": 1797409496.269662,
       "matches": 0,
       "wins": 0
     },
@@ -60,176 +60,466 @@
   "publishers": {
     "cnbc.com": {
       "name": "CNBC",
-      "checked": 1797323190.35336,
-      "last_seen": 1797323190.35336
+      "checked": 1797409599.4969826,
+      "last_seen": 1797409599.4969826
     },
     "washingtonpost.com": {
       "name": "The Washington Post",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "wsj.com": {
       "name": "WSJ",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "nytimes.com": {
       "name": "The New York Times",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "fool.com": {
       "name": "The Motley Fool",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "reuters.com": {
       "name": "Reuters",
       "checked": 1797323190.35336,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "bloomberg.com": {
       "name": "Bloomberg.com",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "finance.yahoo.com": {
       "name": "Yahoo Finance",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "nbcnews.com": {
       "name": "NBC News",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "abcnews.com": {
       "name": "ABC News - Breaking News, Latest News and Videos",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "cbsnews.com": {
       "name": "CBS News",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "aljazeera.com": {
       "name": "Al Jazeera",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "theguardian.com": {
       "name": "The Guardian",
-      "checked": 1797236676.1437583,
-      "last_seen": 1797323190.35336
+      "checked": 1797409599.4969826,
+      "last_seen": 1797409599.4969826
     },
     "fortune.com": {
       "name": "Fortune",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "pbs.org": {
       "name": "PBS",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "thehill.com": {
       "name": "The Hill",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "politico.com": {
       "name": "Politico",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "cnn.com": {
       "name": "CNN",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "apnews.com": {
       "name": "AP News",
-      "checked": 1797236676.1437583,
-      "last_seen": 1797323190.35336
+      "checked": 1797409599.4969826,
+      "last_seen": 1797409599.4969826
     },
     "bbc.com": {
       "name": "BBC",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "businessinsider.com": {
       "name": "Business Insider",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "benzinga.com": {
       "name": "Benzinga",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "axios.com": {
       "name": "Axios",
       "checked": 0,
-      "last_seen": 1797323190.35336
+      "last_seen": 1797409599.4969826
     },
     "openai.com": {
       "name": "OpenAI",
-      "checked": 1797236676.1437583,
-      "last_seen": 1797323190.35336
+      "checked": 1797409599.4969826,
+      "last_seen": 1797409599.4969826
+    },
+    "coindesk.com": {
+      "name": "CoinDesk",
+      "checked": 1797323190.35336,
+      "last_seen": 1797409599.4969826
+    },
+    "nasdaq.com": {
+      "name": "Nasdaq",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "247wallst.com": {
+      "name": "24/7 Wall St.",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "marketwatch.com": {
+      "name": "MarketWatch",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "investing.com": {
+      "name": "Investing.com",
+      "checked": 1797323190.35336,
+      "last_seen": 1797409599.4969826
+    },
+    "time.com": {
+      "name": "Time Magazine",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "theblock.co": {
+      "name": "The Block",
+      "checked": 1797323190.35336,
+      "last_seen": 1797409599.4969826
+    },
+    "seekingalpha.com": {
+      "name": "Seeking Alpha",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "tradingview.com": {
+      "name": "TradingView",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "techcrunch.com": {
+      "name": "TechCrunch",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "usatoday.com": {
+      "name": "USA Today",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "scmp.com": {
+      "name": "South China Morning Post",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "futurism.com": {
+      "name": "Futurism",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "beincrypto.com": {
+      "name": "BeInCrypto",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "cointribune.com": {
+      "name": "Cointribune",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "forbes.com": {
+      "name": "Forbes",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "economist.com": {
+      "name": "The Economist",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "aa.com.tr": {
+      "name": "Anadolu Ajansı",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "coinpedia.org": {
+      "name": "Coinpedia",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "crypto.news": {
+      "name": "Crypto News",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "bitcoinfoundation.org": {
+      "name": "Bitcoin Foundation",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "etfstream.com": {
+      "name": "ETF Stream",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "investors.com": {
+      "name": "Investor's Business Daily",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "barrons.com": {
+      "name": "Barron's",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "theatlantic.com": {
+      "name": "The Atlantic",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "theverge.com": {
+      "name": "The Verge",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "bitcoinmagazine.com": {
+      "name": "Bitcoin Magazine",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "semafor.com": {
+      "name": "Semafor",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "etfdb.com": {
+      "name": "ETF Database",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "fastcompany.com": {
+      "name": "Fast Company",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "developer.nvidia.com": {
+      "name": "NVIDIA Developer",
+      "checked": 1797323190.35336,
+      "last_seen": 1797409599.4969826
+    },
+    "occ.gov": {
+      "name": "Office of the Comptroller of the Currency (OCC) (.gov)",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "poole.ncsu.edu": {
+      "name": "Poole College of Management",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "pionline.com": {
+      "name": "Pensions & Investments",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "npr.org": {
+      "name": "NPR",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "motherjones.com": {
+      "name": "Mother Jones",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "primexbt.com": {
+      "name": "PrimeXBT",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "bitbo.io": {
+      "name": "Bitbo",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "ca.finance.yahoo.com": {
+      "name": "Yahoo! Finance Canada",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "afp.com": {
+      "name": "AFP.com",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "justsecurity.org": {
+      "name": "Just Security",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "latimes.com": {
+      "name": "Los Angeles Times",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "abc7.com": {
+      "name": "ABC7 Los Angeles",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "theregister.com": {
+      "name": "The Register",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "zdnet.com": {
+      "name": "ZDNET",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "sg.finance.yahoo.com": {
+      "name": "Yahoo Finance Singapore",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "kitco.com": {
+      "name": "Kitco",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "thehackernews.com": {
+      "name": "The Hacker News",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "news.sky.com": {
+      "name": "Sky News",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "thetimes.com": {
+      "name": "The Times",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "advisorhub.com": {
+      "name": "AdvisorHub",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "news.bitcoin.com": {
+      "name": "Bitcoin News",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "morningbrew.com": {
+      "name": "Morning Brew",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "ktla.com": {
+      "name": "KTLA",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "platformer.news": {
+      "name": "Platformer",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "lawcommentary.com": {
+      "name": "Law Commentary",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "sbsun.com": {
+      "name": "San Bernardino Sun",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "ft.com": {
+      "name": "Financial Times",
+      "checked": 1797409599.4969826,
+      "last_seen": 1797409599.4969826
+    },
+    "faegredrinker.com": {
+      "name": "Faegre Drinker Biddle & Reath LLP",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "etf.wi.gov": {
+      "name": "Wisconsin Department of Employee Trust Funds | ETF (.gov)",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "tradeweb.com": {
+      "name": "Tradeweb",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "abccolumbia.com": {
+      "name": "ABC Columbia",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "marketsmedia.com": {
+      "name": "Markets Media",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "atlantanewsfirst.com": {
+      "name": "Atlanta News First",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "americanbazaaronline.com": {
+      "name": "The American Bazaar",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "spectator.com": {
+      "name": "The Spectator",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
+    },
+    "paymentsjournal.com": {
+      "name": "PaymentsJournal",
+      "checked": 0,
+      "last_seen": 1797409599.4969826
     },
     "dw.com": {
       "name": "DW.com",
       "checked": 0,
       "last_seen": 1797323190.35336
     },
-    "coindesk.com": {
-      "name": "CoinDesk",
-      "checked": 1797323190.35336,
-      "last_seen": 1797323190.35336
-    },
-    "nasdaq.com": {
-      "name": "Nasdaq",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "247wallst.com": {
-      "name": "24/7 Wall St.",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "marketwatch.com": {
-      "name": "MarketWatch",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "investing.com": {
-      "name": "Investing.com",
-      "checked": 1797323190.35336,
-      "last_seen": 1797323190.35336
-    },
-    "time.com": {
-      "name": "Time Magazine",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "theblock.co": {
-      "name": "The Block",
-      "checked": 1797323190.35336,
-      "last_seen": 1797323190.35336
-    },
     "stonex.com": {
       "name": "StoneX",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "seekingalpha.com": {
-      "name": "Seeking Alpha",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "tradingview.com": {
-      "name": "TradingView",
       "checked": 0,
       "last_seen": 1797323190.35336
     },
@@ -238,28 +528,8 @@
       "checked": 0,
       "last_seen": 1797323190.35336
     },
-    "techcrunch.com": {
-      "name": "TechCrunch",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "usatoday.com": {
-      "name": "USA Today",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
     "theinformation.com": {
       "name": "The Information",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "scmp.com": {
-      "name": "South China Morning Post",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "futurism.com": {
-      "name": "Futurism",
       "checked": 0,
       "last_seen": 1797323190.35336
     },
@@ -268,33 +538,8 @@
       "checked": 0,
       "last_seen": 1797323190.35336
     },
-    "beincrypto.com": {
-      "name": "BeInCrypto",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
     "cryptonews.net": {
       "name": "Cryptonews.net",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "cointribune.com": {
-      "name": "Cointribune",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "forbes.com": {
-      "name": "Forbes",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "economist.com": {
-      "name": "The Economist",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "aa.com.tr": {
-      "name": "Anadolu Ajansı",
       "checked": 0,
       "last_seen": 1797323190.35336
     },
@@ -318,21 +563,6 @@
       "checked": 0,
       "last_seen": 1797323190.35336
     },
-    "coinpedia.org": {
-      "name": "Coinpedia",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "crypto.news": {
-      "name": "Crypto News",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "bitcoinfoundation.org": {
-      "name": "Bitcoin Foundation",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
     "inc.com": {
       "name": "Inc.com",
       "checked": 0,
@@ -348,43 +578,13 @@
       "checked": 0,
       "last_seen": 1797323190.35336
     },
-    "etfstream.com": {
-      "name": "ETF Stream",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
     "forklog.com": {
       "name": "ForkLog",
       "checked": 0,
       "last_seen": 1797323190.35336
     },
-    "investors.com": {
-      "name": "Investor's Business Daily",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "barrons.com": {
-      "name": "Barron's",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
     "newsweek.com": {
       "name": "Newsweek",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "theatlantic.com": {
-      "name": "The Atlantic",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "theverge.com": {
-      "name": "The Verge",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "bitcoinmagazine.com": {
-      "name": "Bitcoin Magazine",
       "checked": 0,
       "last_seen": 1797323190.35336
     },
@@ -398,23 +598,8 @@
       "checked": 0,
       "last_seen": 1797323190.35336
     },
-    "semafor.com": {
-      "name": "Semafor",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "etfdb.com": {
-      "name": "ETF Database",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
     "9to5mac.com": {
       "name": "9to5Mac",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "fastcompany.com": {
-      "name": "Fast Company",
       "checked": 0,
       "last_seen": 1797323190.35336
     },
@@ -451,11 +636,6 @@
     "global.morningstar.com": {
       "name": "Morningstar",
       "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "developer.nvidia.com": {
-      "name": "NVIDIA Developer",
-      "checked": 1797323190.35336,
       "last_seen": 1797323190.35336
     },
     "etf.com": {
@@ -538,23 +718,8 @@
       "checked": 0,
       "last_seen": 1797323190.35336
     },
-    "occ.gov": {
-      "name": "Office of the Comptroller of the Currency (OCC) (.gov)",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "poole.ncsu.edu": {
-      "name": "Poole College of Management",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
     "gfmag.com": {
       "name": "Global Finance Magazine",
-      "checked": 0,
-      "last_seen": 1797323190.35336
-    },
-    "pionline.com": {
-      "name": "Pensions & Investments",
       "checked": 0,
       "last_seen": 1797323190.35336
     },
@@ -598,23 +763,8 @@
       "checked": 0,
       "last_seen": 1797323190.35336
     },
-    "npr.org": {
-      "name": "NPR",
-      "checked": 0,
-      "last_seen": 1797236676.1437583
-    },
-    "motherjones.com": {
-      "name": "Mother Jones",
-      "checked": 0,
-      "last_seen": 1797236676.1437583
-    },
     "tomshardware.com": {
       "name": "Tom's Hardware",
-      "checked": 0,
-      "last_seen": 1797236676.1437583
-    },
-    "primexbt.com": {
-      "name": "PrimeXBT",
       "checked": 0,
       "last_seen": 1797236676.1437583
     },
@@ -625,7 +775,7 @@
     },
     "deploymentsafety.openai.com": {
       "name": "OpenAI",
-      "checked": 1797236676.1437583,
+      "checked": 1797409599.4969826,
       "last_seen": 1797236676.1437583
     },
     "ms.now": {
@@ -643,18 +793,8 @@
       "checked": 0,
       "last_seen": 1797236676.1437583
     },
-    "bitbo.io": {
-      "name": "Bitbo",
-      "checked": 0,
-      "last_seen": 1797236676.1437583
-    },
     "independent.co.uk": {
       "name": "The Independent",
-      "checked": 0,
-      "last_seen": 1797236676.1437583
-    },
-    "ca.finance.yahoo.com": {
-      "name": "Yahoo! Finance Canada",
       "checked": 0,
       "last_seen": 1797236676.1437583
     },
@@ -740,11 +880,6 @@
     },
     "vaneck.com": {
       "name": "VanEck",
-      "checked": 0,
-      "last_seen": 1797236676.1437583
-    },
-    "afp.com": {
-      "name": "AFP.com",
       "checked": 0,
       "last_seen": 1797236676.1437583
     },
@@ -858,16 +993,6 @@
       "checked": 0,
       "last_seen": 1797150160.11612
     },
-    "justsecurity.org": {
-      "name": "Just Security",
-      "checked": 0,
-      "last_seen": 1797150160.11612
-    },
-    "latimes.com": {
-      "name": "Los Angeles Times",
-      "checked": 0,
-      "last_seen": 1797150160.11612
-    },
     "vox.com": {
       "name": "Vox",
       "checked": 0,
@@ -948,11 +1073,6 @@
       "checked": 0,
       "last_seen": 1797150160.11612
     },
-    "abc7.com": {
-      "name": "ABC7 Los Angeles",
-      "checked": 0,
-      "last_seen": 1797150160.11612
-    },
     "iranintl.com": {
       "name": "Iran International",
       "checked": 0,
@@ -1028,18 +1148,8 @@
       "checked": 0,
       "last_seen": 1797063636.073873
     },
-    "theregister.com": {
-      "name": "The Register",
-      "checked": 0,
-      "last_seen": 1797063636.073873
-    },
     "prospect.org": {
       "name": "The American Prospect",
-      "checked": 0,
-      "last_seen": 1797063636.073873
-    },
-    "zdnet.com": {
-      "name": "ZDNET",
       "checked": 0,
       "last_seen": 1797063636.073873
     },
@@ -1050,11 +1160,6 @@
     },
     "newsnationnow.com": {
       "name": "NewsNation",
-      "checked": 0,
-      "last_seen": 1797063636.073873
-    },
-    "sg.finance.yahoo.com": {
-      "name": "Yahoo Finance Singapore",
       "checked": 0,
       "last_seen": 1797063636.073873
     },
@@ -1070,11 +1175,6 @@
     },
     "au.finance.yahoo.com": {
       "name": "Yahoo Finance Australia",
-      "checked": 0,
-      "last_seen": 1797063636.073873
-    },
-    "kitco.com": {
-      "name": "Kitco",
       "checked": 0,
       "last_seen": 1797063636.073873
     },
@@ -1175,7 +1275,7 @@
     },
     "federalreserve.gov": {
       "name": "Federal Reserve (.gov)",
-      "checked": 1797236676.1437583,
+      "checked": 1797409599.4969826,
       "last_seen": 1796977121.8833144
     },
     "espn.com": {
@@ -1191,11 +1291,6 @@
     "whitehouse.gov": {
       "name": "The White House (.gov)",
       "checked": 1797323190.35336,
-      "last_seen": 1796977121.8833144
-    },
-    "thehackernews.com": {
-      "name": "The Hacker News",
-      "checked": 0,
       "last_seen": 1796977121.8833144
     },
     "cbc.ca": {
@@ -1258,11 +1353,6 @@
       "checked": 0,
       "last_seen": 1796977121.8833144
     },
-    "news.sky.com": {
-      "name": "Sky News",
-      "checked": 0,
-      "last_seen": 1796890602.6579843
-    },
     "politico.eu": {
       "name": "POLITICO.eu",
       "checked": 0,
@@ -1270,11 +1360,6 @@
     },
     "artnews.com": {
       "name": "ARTnews.com",
-      "checked": 0,
-      "last_seen": 1796890602.6579843
-    },
-    "thetimes.com": {
-      "name": "The Times",
       "checked": 0,
       "last_seen": 1796890602.6579843
     },
@@ -1443,16 +1528,6 @@
       "checked": 0,
       "last_seen": 1796717686.8124235
     },
-    "advisorhub.com": {
-      "name": "AdvisorHub",
-      "checked": 0,
-      "last_seen": 1796717686.8124235
-    },
-    "news.bitcoin.com": {
-      "name": "Bitcoin News",
-      "checked": 0,
-      "last_seen": 1796717686.8124235
-    },
     "rferl.org": {
       "name": "Radio Free Europe/Radio Liberty",
       "checked": 0,
@@ -1490,11 +1565,6 @@
     },
     "nationthailand.com": {
       "name": "Nation Thailand",
-      "checked": 0,
-      "last_seen": 1796631283.2848175
-    },
-    "morningbrew.com": {
-      "name": "Morning Brew",
       "checked": 0,
       "last_seen": 1796631283.2848175
     },
@@ -1660,11 +1730,6 @@
     },
     "wral.com": {
       "name": "WRAL",
-      "checked": 0,
-      "last_seen": 1796458360.8798916
-    },
-    "ktla.com": {
-      "name": "KTLA",
       "checked": 0,
       "last_seen": 1796458360.8798916
     },
@@ -1915,7 +1980,7 @@
     },
     "blogs.nvidia.com": {
       "name": "NVIDIA Blog",
-      "checked": 1797236676.1437583,
+      "checked": 1797409599.4969826,
       "last_seen": 1796199152.070875
     },
     "thewrap.com": {
@@ -1992,72 +2057,7 @@
       "name": "Superpower Daily",
       "checked": 0,
       "last_seen": 1796112750.161175
-    },
-    "coinmarketcap.com": {
-      "name": "CoinMarketCap",
-      "checked": 0,
-      "last_seen": 1796112750.161175
-    },
-    "news8000.com": {
-      "name": "news8000.com",
-      "checked": 0,
-      "last_seen": 1796112750.161175
-    },
-    "ksla.com": {
-      "name": "KSLA",
-      "checked": 0,
-      "last_seen": 1796112750.161175
-    },
-    "abc7news.com": {
-      "name": "ABC7 Bay Area",
-      "checked": 0,
-      "last_seen": 1796112750.161175
-    },
-    "claimsjournal.com": {
-      "name": "Claims Journal",
-      "checked": 0,
-      "last_seen": 1796112750.161175
-    },
-    "thepostathens.com": {
-      "name": "The Post",
-      "checked": 0,
-      "last_seen": 1796112750.161175
-    },
-    "bozemandailychronicle.com": {
-      "name": "Bozeman Daily Chronicle",
-      "checked": 0,
-      "last_seen": 1796112750.161175
-    },
-    "zeteo.com": {
-      "name": "Zeteo | Substack",
-      "checked": 0,
-      "last_seen": 1796112750.161175
-    },
-    "mynorthwest.com": {
-      "name": "MyNorthwest.com",
-      "checked": 0,
-      "last_seen": 1796112750.161175
-    },
-    "appleinsider.com": {
-      "name": "AppleInsider",
-      "checked": 0,
-      "last_seen": 1796112750.161175
-    },
-    "zacks.com": {
-      "name": "Zacks Investment Research",
-      "checked": 0,
-      "last_seen": 1796112750.161175
-    },
-    "wfmz.com": {
-      "name": "WFMZ.com",
-      "checked": 0,
-      "last_seen": 1796112750.161175
-    },
-    "modernghana.com": {
-      "name": "Modern Ghana",
-      "checked": 0,
-      "last_seen": 1796112750.161175
     }
   },
-  "last_scan": 1797323190.35336
+  "last_scan": 1797409599.4969826
 }
