@@ -18,8 +18,8 @@
       "added": 1795680615.5296438,
       "active": false,
       "trial": 1797523746.3812919,
-      "matches": 0,
-      "wins": 0
+      "matches": 1,
+      "wins": 1
     },
     "https://www.investing.com/rss/news_301.rss": {
       "added": 1795680615.5296438,
@@ -31,28 +31,28 @@
     "https://blogs.nvidia.com/feed/": {
       "added": 1796026347.4792323,
       "active": false,
-      "trial": 1797523632.5367785,
+      "trial": 1797523864.367255,
       "matches": 0,
       "wins": 0
     },
     "https://blogs.nvidia.com/comments/feed/": {
       "added": 1796026347.4792323,
       "active": false,
-      "trial": 1797523632.5367785,
+      "trial": 1797523864.367255,
       "matches": 0,
       "wins": 0
     },
     "https://nvidianews.nvidia.com/rss.xml": {
       "added": 1796112750.161175,
       "active": false,
-      "trial": 1797523632.5367785,
+      "trial": 1797523864.367255,
       "matches": 0,
       "wins": 0
     },
     "https://deploymentsafety.openai.com/rss.xml": {
       "added": 1797063636.073873,
       "active": false,
-      "trial": 1797523632.5367785,
+      "trial": 1797523864.367255,
       "matches": 0,
       "wins": 0
     }
