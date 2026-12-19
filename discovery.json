@@ -31,28 +31,28 @@
     "https://blogs.nvidia.com/feed/": {
       "added": 1796026347.4792323,
       "active": false,
-      "trial": 1797673978.8562348,
+      "trial": 1797674220.1012108,
       "matches": 0,
       "wins": 0
     },
     "https://blogs.nvidia.com/comments/feed/": {
       "added": 1796026347.4792323,
       "active": false,
-      "trial": 1797673978.8562348,
+      "trial": 1797674220.1012108,
       "matches": 0,
       "wins": 0
     },
     "https://nvidianews.nvidia.com/rss.xml": {
       "added": 1796112750.161175,
       "active": false,
-      "trial": 1797673978.8562348,
+      "trial": 1797674220.1012108,
       "matches": 0,
       "wins": 0
     },
     "https://deploymentsafety.openai.com/rss.xml": {
       "added": 1797063636.073873,
       "active": false,
-      "trial": 1797673978.8562348,
+      "trial": 1797674220.1012108,
       "matches": 0,
       "wins": 0
     }
